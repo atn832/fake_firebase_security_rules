@@ -1,3 +1,7 @@
+## 0.6.1
+
+Widened dependency to equatable from `^2.0.5` to `>=2.0.5 < 4.0.0` ([PR-12](https://github.com/atn832/fake_firebase_security_rules/pull/12)). Thank you [AngeloAvv](https://github.com/AngeloAvv)!
+
 ## 0.6.0
 
 * **BREAKING CHANGE**: Updated `cel` dependency to 0.6.0 for stricter evaluation of missing key values. For example, when evaluating `request.auth == null`, `request.auth` has to be defined as `null`. If `auth` is missing, it will throw an exception.
